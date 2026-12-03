@@ -1,0 +1,47 @@
+<svg width="1440" height="715" viewBox="0 0 1440 715" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Atmosphere / open studio and road reflection" clip-path="url(#clip0_0_40)">
+<g id="Spectrum / white-dominant floor reflection" opacity="0.36" filter="url(#filter0_f_0_40)">
+<ellipse cx="723.124" cy="549.555" rx="370" ry="52" transform="rotate(-5 723.124 549.555)" fill="url(#paint0_linear_0_40)"/>
+</g>
+<g id="Soft product contact shadow" opacity="0.1" filter="url(#filter1_f_0_40)">
+<ellipse cx="720" cy="595" rx="180" ry="12" fill="#364554"/>
+</g>
+<g id="Road light / quiet riding association" opacity="0.68" clip-path="url(#clip1_0_40)">
+<path id="Vector" d="M70 706.588C330 683.456 455 504.706 650 431.103M1370 706.588C1110 683.456 985 504.706 790 431.103" stroke-width="2" stroke="url(#paint1_linear_0_40)"/>
+<path id="Vector_2" d="M76 715C337 690.816 462 512.066 657 438.463M1364 715C1103 690.816 978 512.066 783 438.463" stroke-width="10" stroke="white" stroke-opacity="0.7"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_f_0_40" x="336.504" y="470.527" width="773.241" height="158.055" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="9" result="effect1_foregroundBlur_0_40"/>
+</filter>
+<filter id="filter1_f_0_40" x="520" y="563" width="400" height="64" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="10" result="effect1_foregroundBlur_0_40"/>
+</filter>
+<linearGradient id="paint0_linear_0_40" x1="353.124" y1="549.555" x2="1093.12" y2="549.555" gradientUnits="userSpaceOnUse">
+<stop stop-color="#2F6FED" stop-opacity="0"/>
+<stop offset="0.23" stop-color="#2F6FED" stop-opacity="0.22"/>
+<stop offset="0.33" stop-color="#1FB6D4" stop-opacity="0.28"/>
+<stop offset="0.42" stop-color="#7FDCC9" stop-opacity="0.19"/>
+<stop offset="0.51" stop-color="white" stop-opacity="0.93"/>
+<stop offset="0.63" stop-color="#9AA7FF" stop-opacity="0.32"/>
+<stop offset="0.76" stop-color="#6B7CFF" stop-opacity="0.22"/>
+<stop offset="1" stop-color="#6B7CFF" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="paint1_linear_0_40" x1="70" y1="706.588" x2="70" y2="431.103" gradientUnits="userSpaceOnUse">
+<stop stop-color="#9CAEBB" stop-opacity="0"/>
+<stop offset="0.45" stop-color="#A7B8C5" stop-opacity="0.28"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</linearGradient>
+<clipPath id="clip0_0_40">
+<rect width="1440" height="715" fill="white"/>
+</clipPath>
+<clipPath id="clip1_0_40">
+<rect width="1440" height="715" fill="white"/>
+</clipPath>
+</defs>
+</svg>
